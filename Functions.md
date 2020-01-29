@@ -1,17 +1,17 @@
-1.To store projectile balls
+1.To store projectile balls.
 
-2.Turn On/Off
+2.Turn ON or OFF.
 
-3.Mechanism to throw ball
+3.Mechanism to throw a ball.
 
-4.Adjustment of angle
+4.Adjustment of angle.
 
-5.Target to catch balls
+5.Target to catch balls.
 
-6.Adjustment of speed
+6.Adjustment of speed.
 
-7.Display the points
+7.Display the scored points.
 
-8.Movement of target receiver
+8.Movement of target receiver.
 
-9.Sense catching
+9.Sense of catching.
