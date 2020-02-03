@@ -4,3 +4,5 @@
 |2)No. of operations.| The machine must allow 3 tries.|
 |3)Cost| The machine must cost no more than 5000 rupees.|
 |4)Materials to be used| Any material that would respect the budget can be used.|
+
+
