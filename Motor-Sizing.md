@@ -13,7 +13,7 @@ M  = 0.716
 
 F = 0.716*9.81 = 7.02396
 
-T = 7.024*1.2 = 8.4288kg-cm
+Torque = 7.024*1.2 = 8.4288kg-cm
 
 Factor of safety = 1.5
 
@@ -41,4 +41,7 @@ F = 0.1025
 
 T = 0.1025*2
 
-T = 0.205
+Torque = 0.205
+
+# Battery Sizing
+12 volt adapter is used
